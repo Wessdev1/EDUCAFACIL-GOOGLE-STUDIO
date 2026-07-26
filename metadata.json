@@ -1,0 +1,6 @@
+{
+  "name": "EducaFácil TEA",
+  "description": "Gerador de apostilas e atividades adaptadas para alunos com autismo (TEA) por ano, matéria e quantidade de questões.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+# EDUCAFACIL - TEA
+
+> Ferramenta para professores criarem apostilas adaptadas para crianças com Transtorno do Espectro Autista (TEA), com apoio visual, em Português, Espanhol e Inglês, exportando para PDF e Word.
+
+EDUCAFACIL - TEA ajuda educadores a preparar atividades inclusivas em minutos: escolha ano, matéria e quantidade de questões; a ferramenta monta uma apostila visual, alinhada à BNCC e ao Common Core, pronta para imprimir. O plano PRO desbloqueia Ciências, História, Geografia e Inglês, ilustrações por IA sem limite e apostilas sem marca d'água.
+
+## Pages
+
+- [Landing](/landing): Apresentação do produto, benefícios, depoimentos e oferta promocional.
+- [App](/): Gerador de apostilas adaptadas para alunos com TEA (login necessário para uso completo).
